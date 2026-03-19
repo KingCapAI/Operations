@@ -1,0 +1,11 @@
+{
+  "name": "social-content-manager",
+  "version": "1.0.0",
+  "description": "Social content management platform for marketers - manage, edit, and post social content across Instagram, LinkedIn, and Facebook",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": ["social-media", "content-management", "marketing"],
+  "license": "MIT"
+}
